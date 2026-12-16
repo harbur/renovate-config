@@ -12,6 +12,8 @@
     "at any time"
   ],
   "rebaseWhen": "conflicted",
+  "minimumReleaseAge": "1 day",
+  "internalChecksFilter": "strict",
   "lockFileMaintenance": {
     "enabled": true,
     "schedule": [
